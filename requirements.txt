@@ -1,0 +1,6 @@
+# Python packages for the Mac side: the host agent (host/) and the tools
+# (tools/). The code that runs on the Presto uses only the MicroPython
+# firmware's built-in modules.
+pyserial  # host/agent.py, tools/capture.py
+Pillow    # host/pilshim.py, the preview renderer
+mpremote  # tools/deploy.sh, tools/install_buddy.sh, tools/capture.py
